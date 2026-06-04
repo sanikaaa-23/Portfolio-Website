@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanika Gondhale | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">SG</h2>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <select id="themeSelect">
+          <option value="purple">Purple</option>
+          <option value="blue">Blue</option>
+          <option value="green">Green</option>
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="small-text">Hello, I'm</p>
+      <h1>Sanika Gondhale</h1>
+      <h2>Web Development Enthusiast | CSE Student</h2>
+      <p>
+        A Computer Science Engineering student passionate about building clean,
+        responsive, and user-friendly websites.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section reveal">
+    <h2 class="section-title">About Me</h2>
+    <p class="about-text">
+    I am a Computer Science Engineering student at Pimpri Chinchwad University with a keen interest in web development. 
+    Currently, I am strengthening my knowledge of HTML, CSS, JavaScript, C++, and Data Structures & Algorithms.
+     I am passionate about creating responsive web applications, learning emerging technologies, and continuously improving my technical
+      and problem-solving skills.
+    </p>
+  </section>
+
+  <section id="education" class="section reveal">
+    <h2 class="section-title">Education</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>B.Tech CSE</h3>
+        <p>Pimpri Chinchwad University</p>
+        <p>CGPA: 8.25</p>
+        <p>Batch: 2024-2028</p>
+      </div>
+
+      <div class="card">
+        <h3>Class 12</h3>
+        <p>Spring Dales JR.College</p>
+        <p>Percentage: 75.35%</p>
+      </div>
+
+      <div class="card">
+        <h3>Class 10</h3>
+        <p>PSBA English School</p>
+        <p>Percentage: 90%</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section reveal">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>C++</span>
+      <span>GitHub</span>
+      <span> C programming</span>
+      <span>Communication</span>
+      <span>Teamwork & Collaboration</span>
+      <span>Adaptablity</span>
+      <span>Time Management</span>
+    </div>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          Developed a responsive personal portfolio website using HTML, CSS, and JavaScript. Features include theme customization, animated UI elements, smooth navigation, responsive design, and project showcase sections
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>To-Do List App</h3>
+        <p>
+          A task management web application that allows users to add, complete,
+          and delete daily tasks easily.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Calculator</h3>
+        <p>
+          A basic calculator project that performs arithmetic operations such as
+          addition, subtraction, multiplication, and division.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="section reveal">
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Google Student Ambassador</h3>
+        <p>Shortlisted for the Google Student Ambassador Program.</p>
+      </div>
+
+      <div class="card">
+        <h3>District Level Volleyball</h3>
+        <p>Played volleyball at district level and participated in various competitions.</p>
+      </div>
+
+      <div class="card">
+        <h3>Certifications</h3>
+        <p>Completed certifications from Coursera and Red Hat.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section reveal">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+      <p>Email: <strong>gondhalesanika32@gmail.com</strong></p>
+
+  <p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/sanika-gondhale-526220379"
+       target="_blank">
+       View LinkedIn Profile
+    </a>
+  </p>
+
+  <p>
+    GitHub:
+    <a href="https://github.com/sanikaaa-23"
+       target="_blank">
+       View GitHub Profile
+    </a>
+  </p>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Sanika Gondhale | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
